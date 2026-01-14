@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>The Mirth Volunteer</title>
+  <style>
+    body {
+      background-color: #0e0e0e;
+      color: #eaeaea;
+      font-family: Georgia, serif;
+      text-align: center;
+      padding-top: 20%;
+    }
+    a {
+      color: #cfae70;
+      text-decoration: none;
+      font-style: italic;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>The Mirth Volunteer</h1>
+
+  <p>
+    A quiet village breathes between forest and winter.<br>
+    Only remembered names may enter.
+  </p>
+
+  <br>
+
+  <a href="#">Enter</a>
+
+  <p style="margin-top:50px; font-size:0.9em;">
+    The hearth is warm, even in silence.
+  </p>
+
+</body>
+</html>
